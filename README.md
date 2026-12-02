@@ -227,7 +227,7 @@ Through this project, I gained practical experience in:
 
 ## 👨‍💻 Author
 
-**Your Name**
+Abhishek Verma
 
 Aspiring Data Analyst | SQL | PostgreSQL | Python | Power BI | Excel
 
